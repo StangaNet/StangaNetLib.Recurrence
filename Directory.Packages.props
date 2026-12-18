@@ -7,8 +7,8 @@
       Concurrency 1.0.1 (published) requires Core >= 1.0.2 and Microsoft.Extensions.* >= 10.0.12,
       but GitHub Packages currently only hosts Core up to 1.0.1. Pin Concurrency 1.0.0 (same as Jobs).
     -->
-    <PackageVersion Include="StangaNetLib.Core" Version="1.0.1" />
-    <PackageVersion Include="StangaNetLib.Concurrency" Version="1.0.2" />
+    <PackageVersion Include="StangaNetLib.Core" Version="2.0.0" />
+    <PackageVersion Include="StangaNetLib.Concurrency" Version="2.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="10.0.16" />
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.16" />
     <PackageVersion Include="Microsoft.Extensions.Options" Version="10.0.16" />

@@ -3,7 +3,7 @@
     <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
     <AssemblyName>StangaNetLib.Recurrence</AssemblyName>
     <RootNamespace>StangaNetLib.Recurrence</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Description>Recurring rule engine with idempotent occurrence materialization to a configurable horizon. Calendar logic only — scheduling stays in StangaNetLib.Jobs or the host.</Description>
     <PackageTags>recurrence;calendar;schedule;occurrences;stanganet</PackageTags>
   </PropertyGroup>

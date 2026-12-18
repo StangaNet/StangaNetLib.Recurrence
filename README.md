@@ -1,7 +1,7 @@
 # StangaNetLib.Recurrence
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.Recurrence/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.Recurrence/actions/workflows/main.yml)
-![NuGet](https://img.shields.io/badge/nuget-1.0.0-blue)
+![NuGet](https://img.shields.io/badge/nuget-1.0.1-blue)
 ![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%209.0%20%7C%2010.0-512BD4)
 
 Recurring **calendar rules** and **idempotent occurrence materialization**. This library decides *what* to create and *when*; periodic execution belongs to [`StangaNetLib.Jobs`](https://github.com/StangaNet/StangaNetLib.Jobs) (or your host).
@@ -9,7 +9,7 @@ Recurring **calendar rules** and **idempotent occurrence materialization**. This
 ## Installation
 
 ```xml
-<PackageReference Include="StangaNetLib.Recurrence" Version="1.0.0" />
+<PackageReference Include="StangaNetLib.Recurrence" Version="1.0.1" />
 ```
 
 ## Core Components

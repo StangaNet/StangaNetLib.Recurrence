@@ -21,6 +21,12 @@ Recurring **calendar rules** and **idempotent occurrence materialization**. This
 
 .NET 8 and .NET 9 reached end of support on November 10, 2026. Projects that still target them can keep using `StangaNetLib.Recurrence` 1.0.1; every new release targets .NET 10 and .NET 11 only.
 
+## How it's built
+
+The 1.x line of this library was written by hand. From 2.0.0, it is developed together with several AI models (cloud-hosted and locally-run), and every change is reviewed by the maintainer before a release.
+
+The 2.x line is an experimental environment: Semantic Versioning is respected, but the library is not guaranteed for critical production use. See [AI in StangaNet development](https://github.com/StangaNet/.github/blob/main/AI.md).
+
 ## Core Components
 
 | Namespace | Components | Purpose |
